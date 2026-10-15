@@ -1,0 +1,16 @@
+# NAME:UU远程
+# DESC:网易UU远程 (GameViewer / nrd)
+# UPDATED:2026-10-15
+# SOURCE:Surge iOS 5.23.0 实抓 639 reqs / 25 hosts
+# DOMAIN-SUFFIX:3
+# DOMAIN:5
+# TOTAL:8
+
+DOMAIN-SUFFIX,nrd.nie.163.com
+DOMAIN-SUFFIX,fp.ps.netease.com
+DOMAIN-SUFFIX,proxima.nie.netease.com
+DOMAIN,gameviewer.qiyukf.com
+DOMAIN,shence-api.mumu.163.com
+DOMAIN,fcount-api.webapp.163.com
+DOMAIN,sentry.netease.com
+DOMAIN,adl.netease.com
