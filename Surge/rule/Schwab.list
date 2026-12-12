@@ -25,3 +25,16 @@ DOMAIN-SUFFIX,schwabfunds.com
 DOMAIN-SUFFIX,schwabassetmanagement.com
 # 遗留：TD Ameritrade（已并入嘉信，旧链接仍可能跳转）
 DOMAIN-SUFFIX,tdameritrade.com
+
+# ===== 移动端 App / thinkorswim 抓包补充（2026-12-12）=====
+# Schwab 自有域均为 *.schwab.com，已被上面 DOMAIN-SUFFIX,schwab.com 覆盖（无漏）。
+# 抓包确认的 App 子域（示例，均已被 suffix 覆盖）：
+#   jfk2-mobile-api-gateway / mobile-authservice / clickstreamapi / smetric /
+#   transmitdrs / tsdrs / count / bynder / streamer-mobile / sws-gateway-nr / thinkorswim-mobile-config
+# 以下为 Schwab 专属 / 内容媒体类第三方端点，用精确域名（勿用整域）：
+DOMAIN,charlesschwab.data.adobedc.net
+DOMAIN,cf-images.us-east-1.prod.boltdns.net
+DOMAIN,edge.api.brightcove.com
+DOMAIN,metrics.brightcove.com
+DOMAIN,www.trefis.com
+DOMAIN,plus.cnbc.com
