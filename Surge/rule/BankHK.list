@@ -1,26 +1,82 @@
 #!name=BankHK
 #!desc=direct
 # AUTHOR: ipan777
-# REPO: https://github.com/ipan777/rule
-# UPDATED: 2024-9-8 16:16:50
+# REPO: https://github.com/ipan777/iostools
+# UPDATED: 2026-12-12
 
-#中银香港
+# 香港银行合集（Surge RULE-SET，纯域名规则，策略由引用处指定）
+# 逐家按 官网 / 网银 / APP-API / CDN 抓取补全
+
+# ================= 原有 4 家（补全）=================
+# ---- 中银香港 BOCHK ----
 DOMAIN-SUFFIX,bochk.com
+DOMAIN-SUFFIX,bocifunds.com
+DOMAIN-SUFFIX,bocpay.com.hk
+DOMAIN-SUFFIX,boclife.com.hk
 DOMAIN-SUFFIX,etnet.com.hk
 
-#汇丰香港
-DOMAIN-SUFFIX,cdn.optimizely.com
+# ---- 汇丰香港 HSBC ----
 DOMAIN-SUFFIX,hsbc.com.hk
+DOMAIN-SUFFIX,hsbcnet.com
+# 汇丰页面依赖第三方（设备指纹/统计/客服，原配置保留）
+DOMAIN-SUFFIX,cdn.optimizely.com
 DOMAIN-SUFFIX,log-58144bf0.we-stats.com
 DOMAIN-SUFFIX,prod.ap-east-1.vam-hk.cloud1.vv1865.com
 DOMAIN-SUFFIX,sy.idp.liveperson.net
 
-#渣打香港
-DOMAIN-SUFFIX,sc.com,SCHK
+# ---- 渣打香港 Standard Chartered ----
+DOMAIN-SUFFIX,sc.com
+DOMAIN-SUFFIX,standardchartered.com.hk
+# 渣打页面依赖第三方（原配置保留）
 DOMAIN-SUFFIX,standchartbank.data.adobedc.net
 DOMAIN-SUFFIX,adobedtm.com
 
-#ZABANK
+# ---- ZA Bank ----
+DOMAIN-SUFFIX,za.group
 DOMAIN-SUFFIX,zajourney.com
 DOMAIN-SUFFIX,zafinsvc.com
-DOMAIN-SUFFIX,za.group
+DOMAIN-SUFFIX,zabank.com
+
+# ================= 扩展：其他主流港行 =================
+# ---- 恒生银行 Hang Seng ----
+DOMAIN-SUFFIX,hangseng.com
+# ---- 东亚银行 BEA ----
+DOMAIN-SUFFIX,hkbea.com
+# ---- 星展银行(香港) DBS ----
+DOMAIN-SUFFIX,dbs.com.hk
+# ---- 花旗银行(香港) Citibank ----
+DOMAIN-SUFFIX,citibank.com.hk
+# ---- 交通银行(香港) BOCOM ----
+DOMAIN-SUFFIX,bankcomm.com.hk
+# ---- 上海商业银行 Shanghai Commercial Bank ----
+DOMAIN-SUFFIX,shacombank.com.hk
+DOMAIN-SUFFIX,shacombank.com
+# ---- 大新银行 Dah Sing ----
+DOMAIN-SUFFIX,dahsing.com
+# ---- 南洋商业银行 NCB ----
+DOMAIN-SUFFIX,ncb.com.hk
+# ---- 创兴银行 Chong Hing ----
+DOMAIN-SUFFIX,chbank.com
+# ---- 富邦银行(香港) Fubon ----
+DOMAIN-SUFFIX,fubonbank.com.hk
+# ---- 大众银行(香港) Public Bank ----
+DOMAIN-SUFFIX,publicbank.com.hk
+# ---- 信银国际 CNCBI（中信银行国际）----
+DOMAIN-SUFFIX,cncbinternational.com
+DOMAIN-SUFFIX,citicbankintl.com
+# ---- 中国建设银行(亚洲) CCB Asia ----
+DOMAIN-SUFFIX,asia.ccb.com
+# ---- 工银亚洲 ICBC Asia ----
+DOMAIN-SUFFIX,icbcasia.com
+DOMAIN-SUFFIX,icbcasia.com.hk
+# ---- 华侨银行(香港) OCBC ----
+DOMAIN-SUFFIX,ocbc.com.hk
+DOMAIN-SUFFIX,ocbcwhhk.com
+# ---- 虚拟银行（Mox / WeLab / livi / 天星 / 富融 / 蚂蚁 / PAOB）----
+DOMAIN-SUFFIX,mox.com
+DOMAIN-SUFFIX,welab.bank
+DOMAIN-SUFFIX,livibank.com
+DOMAIN-SUFFIX,airstarbank.com
+DOMAIN-SUFFIX,fusionbank.com
+DOMAIN-SUFFIX,antbank.hk
+DOMAIN-SUFFIX,paob.com.hk
