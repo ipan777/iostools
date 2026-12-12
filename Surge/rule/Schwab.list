@@ -1,0 +1,27 @@
+# Schwab 规则集 (Surge RULE-SET / Clash classical)
+# AUTHOR: ipan777
+# REPO: https://github.com/ipan777/iostools
+# UPDATED: 2026-12-12
+# 说明: Charles Schwab 全站域名。大陆直连被墙/间歇阻断，建议走代理。
+# 核实: GreatFire 2026-12-11 -- schwab.com、streamer.schwab.com = Blocked，其余多 Intermittent；
+#       ChinaFirewallTest -- 北京/深圳/内蒙/黑龙江/云南 均 BLOCKED。
+
+# 核心官网 / 登录 / 账户（含全部子域）
+DOMAIN-SUFFIX,schwab.com
+# 交易 API（Schwab Trader API / developer）
+DOMAIN-SUFFIX,schwabapi.com
+# 静态资源 / CDN
+DOMAIN-SUFFIX,schwabcdn.com
+# thinkorswim 交易平台
+DOMAIN-SUFFIX,thinkorswim.com
+# 顾问服务 / Schwab Alliance
+DOMAIN-SUFFIX,schwaballiance.com
+# 退休 / 职场计划
+DOMAIN-SUFFIX,schwabplan.com
+# Schwab Charitable (DAF)
+DOMAIN-SUFFIX,schwabcharitable.org
+# 基金 / 资产管理
+DOMAIN-SUFFIX,schwabfunds.com
+DOMAIN-SUFFIX,schwabassetmanagement.com
+# 遗留：TD Ameritrade（已并入嘉信，旧链接仍可能跳转）
+DOMAIN-SUFFIX,tdameritrade.com
