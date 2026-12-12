@@ -17,6 +17,8 @@ DOMAIN-SUFFIX,etnet.com.hk
 
 # ---- 汇丰香港 HSBC ----
 DOMAIN-SUFFIX,hsbc.com.hk
+DOMAIN-SUFFIX,hsbc.com
+DOMAIN,hsbc.edge.sdk.awswaf.com
 DOMAIN-SUFFIX,hsbcnet.com
 # 汇丰页面依赖第三方（设备指纹/统计/客服，原配置保留）
 DOMAIN-SUFFIX,cdn.optimizely.com
